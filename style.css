@@ -1,0 +1,44 @@
+h1 {
+    text-align: center;
+}
+
+.container {
+    border-style: groove;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+}
+
+.enter-tasks {
+    border-style: groove;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  
+}
+
+.enter-tasks button{
+    width: 25%;
+    padding: 2px;
+    margin: 5px;
+}
+    
+
+#add-item-to-list{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 10px;    
+    padding: 10px;
+    align-items: center;
+    justify-content: center;
+
+}    
+
+/* tasks to complete section - sub class for holding tasks in this grid... */
+.display-tasks {
+    border-style: groove;
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    padding: 10px;
+    
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- 
+    Build a simple to-do list app where the user can:
+    1. Enter a task into an input field
+    2. Click a button to add it to the list
+    3. See each task displayed as a separate <div> or <li>
+    4. Click a "Remove" button on each task to delete it 
+    -->
+
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <h1>My To Do List</h1>
+
+    <div class="container">
+
+        <div class="enter-tasks">
+            <h1>Enter Tasks</h1>
+
+            <div id="add-item-to-list">
+            <form id="add-item-form">
+                <!-- for connects the label to an input vid its ID -->
+                <label for="Task">Task</label> 
+                <input type="text" id="Task" name="Task" placeholder="Task to complete">
+
+                <label for="Time">Time Allocated</label> 
+                <input type="text" id="Time" name="time-allocated" placeholder="How many hours?">
+
+                <label for="Due">Date Due</label> 
+                <input type="date" id="Due" name="due-by">
+
+
+            </form>
+            
+            </div>
+
+            <button id="submit-btn">Submit</button>
+            <button id="clear-btn">Clear Form</button>
+
+
+        </div>
+
+        <div class="display-tasks">
+            <h1>Tasks to Complete</h1>
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>
